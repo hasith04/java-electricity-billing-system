@@ -1,0 +1,6 @@
+# Copy this file to db.properties and set your local MySQL credentials.
+# db.properties is gitignored and never committed.
+
+db.url=jdbc:mysql://localhost/ebs
+db.user=root
+db.password=your_mysql_password_here
